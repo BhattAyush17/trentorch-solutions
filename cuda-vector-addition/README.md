@@ -27,4 +27,4 @@ Keep the name and parameters exactly as written (and every kernel listed, even o
 
 **Run** checks the first two visible cases and shows a performance report. **Submit** also runs hidden cases.
 
-_Part of the [CUDA course](/cuda). Key lesson: Global indexing, bounds checks, host/device flow._
+_Part of the [CUDA course](/modules/gpu). Key lesson: Global indexing, bounds checks, host/device flow._
